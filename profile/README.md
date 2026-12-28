@@ -70,13 +70,28 @@ Products, orders, customers, coupons, teams and analytics in one place.
 
 ## Build with Join Markt
 
-| | |
-| :-- | :-- |
-| [**Quickstart**](https://docs.joinmarkt.com/quickstart) | Add a buy button to any website |
-| [**API reference**](https://docs.joinmarkt.com/api-reference/introduction) | Manage your catalog and orders over REST |
-| [**Webhooks**](https://docs.joinmarkt.com/developers/webhooks) | Receive payment and order updates |
-| [**Checkout links**](https://docs.joinmarkt.com/developers/checkout-links) | Sell with a link, no storefront needed |
-| [**MCP server**](https://docs.joinmarkt.com/developers/mcp) | Run your store from Claude, ChatGPT and other AI apps |
+<table>
+<tr>
+<td width="30%"><a href="https://docs.joinmarkt.com/quickstart"><b>Quickstart</b></a></td>
+<td width="70%">Add a buy button to any website</td>
+</tr>
+<tr>
+<td width="30%"><a href="https://docs.joinmarkt.com/api-reference/introduction"><b>API reference</b></a></td>
+<td width="70%">Manage your catalog and orders over REST</td>
+</tr>
+<tr>
+<td width="30%"><a href="https://docs.joinmarkt.com/developers/webhooks"><b>Webhooks</b></a></td>
+<td width="70%">Receive payment and order updates</td>
+</tr>
+<tr>
+<td width="30%"><a href="https://docs.joinmarkt.com/developers/checkout-links"><b>Checkout links</b></a></td>
+<td width="70%">Sell with a link, no storefront needed</td>
+</tr>
+<tr>
+<td width="30%"><a href="https://docs.joinmarkt.com/developers/mcp"><b>MCP server</b></a></td>
+<td width="70%">Run your store from Claude, ChatGPT and other AI apps</td>
+</tr>
+</table>
 
 ## Security
 
