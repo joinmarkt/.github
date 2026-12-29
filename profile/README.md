@@ -3,28 +3,31 @@
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.joinmarkt.com/join-markt/logo-white.png?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.joinmarkt.com/join-markt/logo-black.png?v=3">
-  <img src="https://cdn.joinmarkt.com/join-markt/logo-black.png?v=3" alt="Join Markt" width="280">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/logo-black.png">
+  <img src="assets/logo-black.png" alt="Join Markt" width="280">
 </picture>
 
 <br />
 <br />
 
-### Commerce infrastructure for digital products
+### The ecommerce platform for digital products
 
-A branded storefront, hosted checkout and instant delivery, run from one dashboard.
+Sell license keys, files and Discord roles from your own store. Instant delivery, 0% platform fee.
 
 [**Website**](https://joinmarkt.com) &nbsp;·&nbsp; [**Documentation**](https://docs.joinmarkt.com) &nbsp;·&nbsp; [**API reference**](https://docs.joinmarkt.com/api-reference/introduction) &nbsp;·&nbsp; [**Pricing**](https://joinmarkt.com/pricing) &nbsp;·&nbsp; [**Status**](https://status.joinmarkt.com)
 
 <br />
 
 <a href="https://joinmarkt.com">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.joinmarkt.com/static/marketing/hero-dashboard-dark-1600.webp">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.joinmarkt.com/static/marketing/hero-dashboard-light-1600.webp">
-  <img src="https://cdn.joinmarkt.com/static/marketing/hero-dashboard-light-1600.webp" alt="The Join Markt merchant dashboard" width="100%">
-</picture>
+  <img src="assets/dashboard.png" alt="The Join Markt dashboard with demo data" width="100%">
+</a>
+
+<br />
+<br />
+
+<a href="https://joinmarkt.com">
+  <img src="assets/store-builder.png" alt="The Join Markt store builder" width="100%">
 </a>
 
 </div>
@@ -100,5 +103,8 @@ Found a vulnerability? Report it privately to [security@joinmarkt.com](mailto:se
 <br />
 
 <div align="center">
+<a href="https://x.com/joinmarkt">X</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/joinmarkt">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@joinmarkt">YouTube</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/joinmarkt">Instagram</a> &nbsp;·&nbsp; <a href="https://www.tiktok.com/@joinmarkt_">TikTok</a> &nbsp;·&nbsp; <a href="https://discord.gg/markt">Discord</a>
+<br />
+<br />
 <sub>© JOIN MARKT LTD &nbsp;·&nbsp; <a href="https://joinmarkt.com/contact">Contact</a> &nbsp;·&nbsp; <a href="https://joinmarkt.com/security">Security</a></sub>
 </div>
