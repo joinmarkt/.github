@@ -103,7 +103,7 @@ Found a vulnerability? Report it privately to [security@joinmarkt.com](mailto:se
 <br />
 
 <div align="center">
-<a href="https://x.com/joinmarkt">X</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/joinmarkt">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@joinmarkt">YouTube</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/joinmarkt">Instagram</a> &nbsp;·&nbsp; <a href="https://www.tiktok.com/@joinmarkt_">TikTok</a> &nbsp;·&nbsp; <a href="https://discord.gg/markt">Discord</a>
+<a href="https://x.com/joinmarkt">X</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/company/joinmarkt">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@joinmarkt">YouTube</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/joinmarkt">Instagram</a> &nbsp;·&nbsp; <a href="https://www.tiktok.com/@joinmarkt.com">TikTok</a> &nbsp;·&nbsp; <a href="https://discord.gg/markt">Discord</a>
 <br />
 <br />
 <sub>© JOIN MARKT LTD &nbsp;·&nbsp; <a href="https://joinmarkt.com/contact">Contact</a> &nbsp;·&nbsp; <a href="https://joinmarkt.com/security">Security</a></sub>
